@@ -14,7 +14,8 @@ For a list of rate plan offers, visit [Hydro-Québec Rate Plan Offers](https://d
  
 # Automations
 
-Automations are a core feature of Home Assistant, allowing you to create rules and behaviors for your smart home devices. A blueprint is a template that simplifies the process of creating automations by providing pre-configured settings and triggers. Using blueprints, you can quickly set up automations tailored to HydroPeak.
+A blueprint is a template that simplifies the process of creating automations by providing pre-configured settings and triggers. 
+Using these blueprints, you can quickly set up automations tailored to Hydro-Peak.
 
 ### Winter Credit
 
