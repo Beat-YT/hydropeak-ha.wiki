@@ -1,6 +1,6 @@
 # Configuration
 
-When adding the Hydro-Peak to Home Assistant, you will need to know your rate plan offer. For example:
+When adding the Hydro-Peak integration to Home Assistant, you will need to know your rate plan offer. For example:
 - **Flex-D**: Your offer is `TPC-DPC`
 - **Winter Credit**: Your offer is `CPC-D`
 
