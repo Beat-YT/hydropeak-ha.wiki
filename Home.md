@@ -53,4 +53,5 @@ HydroPeak provides the following sensors to monitor and prepare for peak events 
 # Notes
 
 - Ensure you configure the integration with the correct rate plan offer for accurate results.
-- Use the sensors in your automations to turn off non-essential devices, adjust heating, or prepare your smart home for peak events.
+- Use the timestamp sensors in your automations to turn off non-essential devices, adjust heating, or prepare your smart home for peak events.
+- Do not rely on diagnostic sensors for triggering automations.
