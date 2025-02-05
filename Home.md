@@ -4,7 +4,7 @@ When adding the Hydro-Peak integration to Home Assistant, you will need to know 
 - **Flex-D**: Your offer is `TPC-DPC`
 - **Winter Credit**: Your offer is `CPC-D`
 
-You can configure the integration directly within Home Assistant to align with your specific rate plan and needs.
+You will need to configure the integration directly within Home Assistant to align with your specific rate plan.
 
 For a list of rate plan offers, visit [Hydro-Québec Rate Plan Offers](https://donnees.hydroquebec.com/explore/dataset/evenements-pointe/information/)
 
