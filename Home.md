@@ -1,4 +1,4 @@
-# Configuration
+## Configuration
 
 When adding the Hydro-Peak integration to Home Assistant, you will need to know your rate plan offer. For example:
 - **Flex-D**: Your offer is `TPC-DPC`
@@ -12,7 +12,7 @@ For a list of rate plan offers, visit [Hydro-Québec Rate Plan Offers](https://d
 
 
  
-# Automations
+## Automations
 
 A blueprint is a template that simplifies the process of creating automations by providing pre-configured settings and triggers. 
 Using these blueprints, you can quickly set up automations tailored to Hydro-Peak.
@@ -32,7 +32,7 @@ Use the blueprint for Flex-D to automate actions during peak events:
 
 
 
-# Sensors
+## Sensors
 
 HydroPeak provides the following sensors to monitor and prepare for peak events (where * is your offer):
 
@@ -48,7 +48,7 @@ HydroPeak provides the following sensors to monitor and prepare for peak events 
 - **Entity ID**: `sensor.hydropeak_*_preheat`
 - **Description**: A configurable timestamp allowing you to prepare devices in advance of a peak event.
 
-# Community & Support
+## Community & Support
 
 Have questions, feature ideas, or want to share your automations using HydroPeak?
 
@@ -59,7 +59,7 @@ https://discord.gg/M8UabTrZAj
 
 
 
-# Notes
+## Notes
 
 - Ensure you configure the integration with the correct rate plan offer for accurate results.
 - Use the timestamp sensors in your automations to turn off non-essential devices, adjust heating, or prepare your smart home for peak events.
