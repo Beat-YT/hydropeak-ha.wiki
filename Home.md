@@ -48,6 +48,15 @@ HydroPeak provides the following sensors to monitor and prepare for peak events 
 - **Entity ID**: `sensor.hydropeak_*_preheat`
 - **Description**: A configurable timestamp allowing you to prepare devices in advance of a peak event.
 
+# Community & Support
+
+Have questions, feature ideas, or want to share your automations using HydroPeak?
+
+Join the Domo-Québec Discord community and chat with others in the #general-hydropeak channel!
+
+📩 Discord invite:
+https://discord.gg/M8UabTrZAj
+
 
 
 # Notes
