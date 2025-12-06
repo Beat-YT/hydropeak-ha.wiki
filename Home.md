@@ -55,3 +55,8 @@ https://discord.gg/M8UabTrZAj
 - Ensure you configure the integration with the correct rate plan offer for accurate results.
 - Use the timestamp sensors in your automations to turn off non-essential devices, adjust heating, or prepare your smart home for peak events.
 - Do not rely on diagnostic sensors for triggering automations.
+- If peak event data appears outdated or missing, you can refresh it by reloading the integration:
+
+  **Settings → Devices & Services → Hydro-Peak → Options → Reload**
+  
+  This triggers an immediate update without needing to restart Home Assistant.
